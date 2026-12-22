@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-inside-voice"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "How loud are we? Ask how many decibels it is, or let it keep an eye on the noise - in a class, or at home in the evening - and say kindly when we should keep it down a little. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -26,7 +26,7 @@ dependencies = [
     "ovos-bus-client>=0.0.8",
     "ovos-date-parser",
     "ovos-number-parser",
-    "ovos-audio-transformer-plugin-noise-level>=0.1.0a1",
+    "ovos-audio-transformer-plugin-noise-level>=0.1.0",
 ]
 
 [project.optional-dependencies]

@@ -57,13 +57,13 @@ This also installs the plugin that listens, but OVOS only runs it once it is nam
 
 ```json
 {
-  "listener": {
-    "audio_transformers": {
-      "ovos-audio-transformer-plugin-noise-level": {}
-    }
+  "audio_transformers": {
+    "ovos-audio-transformer-plugin-noise-level": {}
   }
 }
 ```
+
+(On an older OpenVoiceOS the section belongs inside `"listener"`.)
 
 Without it the skill says that it isn't listening to the room.
 
