@@ -11,7 +11,7 @@
 {"utterance": "hold øje med støjen hver aften", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "brug indestemme efter klokken 20", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "nu er det gruppearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
-{"utterance": "start gruppearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "så er det tid til gruppearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "hold øje med støjen under gruppearbejdet", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "har vi været stille", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
 {"utterance": "har vi larmet for meget", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
@@ -24,6 +24,6 @@
 {"utterance": "stop med at holde øje med støjen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "vi behøver ikke bruge indestemme mere", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "nu er det stillearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
-{"utterance": "start stillearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "så er det tid til stillearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "nu skal vi være helt stille", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "stillearbejde i ti minutter", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

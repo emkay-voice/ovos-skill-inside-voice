@@ -11,7 +11,7 @@
 {"utterance": "let elke avond op het lawaai", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "gebruik je binnenstem na 20 uur", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "het is nu groepswerk", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
-{"utterance": "start groepswerk", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "tijd voor groepswerk", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "let op het lawaai tijdens het groepswerk", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "zijn we stil geweest", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
 {"utterance": "hebben we te veel lawaai gemaakt", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
@@ -24,6 +24,6 @@
 {"utterance": "stop met op het lawaai letten", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "we hoeven onze binnenstem niet meer te gebruiken", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "het is nu stilwerken", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
-{"utterance": "start stilwerken", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "tijd voor stilwerken", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "we moeten nu helemaal stil zijn", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "tien minuten stilwerken", "lang": "nl-NL", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

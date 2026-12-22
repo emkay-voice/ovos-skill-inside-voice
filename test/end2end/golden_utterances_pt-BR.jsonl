@@ -11,7 +11,7 @@
 {"utterance": "fique de olho no barulho todas as noites", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "vamos usar a voz baixinha depois das 20", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "agora é trabalho em grupo", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
-{"utterance": "comece o trabalho em grupo", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "está na hora do trabalho em grupo", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "fique de olho no barulho durante o trabalho em grupo", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "ficamos em silêncio", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
 {"utterance": "fizemos barulho demais", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
@@ -24,6 +24,6 @@
 {"utterance": "pare de monitorar o barulho", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "não precisamos mais usar a voz baixinha", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "agora é trabalho em silêncio", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
-{"utterance": "comece o trabalho em silêncio", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "está na hora do trabalho em silêncio", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "agora temos que ficar em silêncio total", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "trabalho em silêncio por dez minutos", "lang": "pt-BR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

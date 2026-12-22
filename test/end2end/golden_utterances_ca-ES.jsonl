@@ -11,7 +11,7 @@
 {"utterance": "vigila el soroll cada vespre", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "parlem amb veu baixa després de les 20", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "ara toca treball en grup", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
-{"utterance": "comença el treball en grup", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "és hora del treball en grup", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "vigila el soroll durant el treball en grup", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "hem estat en silenci", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
 {"utterance": "hem fet massa soroll", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
@@ -24,6 +24,6 @@
 {"utterance": "no vigilis més el soroll", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "ja no cal parlar amb veu baixa", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "ara toca treball en silenci", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
-{"utterance": "comença el treball en silenci", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "és hora del treball en silenci", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "ara hem d'estar en silenci total", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "treball en silenci durant deu minuts", "lang": "ca-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

@@ -11,7 +11,7 @@
 {"utterance": "zaindu zarata gauero", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "erabili ahots baxua 20 ondoren", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
 {"utterance": "orain talde lana da", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
-{"utterance": "hasi talde lana", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "talde lanerako ordua da", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "zaindu zarata talde lanean", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
 {"utterance": "isilik egon gara", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
 {"utterance": "zarata gehiegi atera dugu", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
@@ -24,6 +24,6 @@
 {"utterance": "ez zaindu gehiago zarata", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "ez dugu ahots baxua gehiago erabili behar", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
 {"utterance": "orain isileko lana da", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
-{"utterance": "hasi isileko lana", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "isileko lanerako ordua da", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "orain erabat isilik egon behar dugu", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
 {"utterance": "isileko lana hamar minutuz", "lang": "eu-ES", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
