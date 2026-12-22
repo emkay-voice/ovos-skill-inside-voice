@@ -1,0 +1,29 @@
+{"utterance": "kalibrer støjmåleren", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "kalibrer støjmåleren til 55 decibel", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "hold øje med støjen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "hold øje med støjniveauet", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "brug indestemme", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "brug indestemme i ti minutter", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "hold ikke øje med støjen om aftenen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "ingen indestemme om aftenen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "vi må gerne larme om aftenen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "brug indestemme om aftenen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "hold øje med støjen hver aften", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "brug indestemme efter klokken 20", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "nu er det gruppearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "start gruppearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "hold øje med støjen under gruppearbejdet", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "har vi været stille", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "har vi larmet for meget", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "har vi brugt indestemme", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "hvor meget larmer vi", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hvor højt er der herinde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hvor støjende er der herinde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hvor mange decibel er der", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hold op med at holde øje med støjen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "stop med at holde øje med støjen", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "vi behøver ikke bruge indestemme mere", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "nu er det stillearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "start stillearbejde", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "nu skal vi være helt stille", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "stillearbejde i ti minutter", "lang": "da-DK", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

@@ -1,0 +1,8 @@
+{
+  "about": "env. {db} dB",
+  "minute": "une minute",
+  "minutes": "{n} minutes",
+  "mode_calm": "Voix douce",
+  "mode_group": "Travail de groupe",
+  "mode_silent": "Travail en silence"
+}

@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Voz bajita",
+  "description": "¿Hacemos mucho ruido? Pregunta cuántos decibelios hay, o deja que vigile el ruido – en clase, o en casa por la noche – y que avise con amabilidad cuando convenga bajar un poco la voz. Solo se mide el volumen; no se graba nada.",
+  "examples": [
+    "cuánto ruido hacemos",
+    "cuántos decibelios hay",
+    "vigila el ruido",
+    "usemos la voz bajita durante diez minutos",
+    "ahora toca trabajo en grupo",
+    "trabajo en silencio durante diez minutos",
+    "hemos estado en silencio",
+    "usemos la voz bajita después de las 20",
+    "deja de vigilar el ruido",
+    "calibra el medidor de ruido a 55 decibelios"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

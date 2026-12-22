@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Innerröst",
+  "description": "Hur mycket låter vi? Fråga hur många decibel det är, eller låt den hålla koll på ljudnivån – i klassrummet eller hemma på kvällen – och säga till vänligt när vi borde dämpa oss lite. Bara hur högt det låter mäts; ingenting spelas in.",
+  "examples": [
+    "hur mycket låter vi",
+    "hur många decibel är det",
+    "håll koll på ljudnivån",
+    "använd innerröst i tio minuter",
+    "nu är det grupparbete",
+    "tyst arbete i tio minuter",
+    "har vi varit tysta",
+    "använd innerröst efter klockan 20",
+    "sluta hålla koll på ljudnivån",
+    "kalibrera bullermätaren till 55 decibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

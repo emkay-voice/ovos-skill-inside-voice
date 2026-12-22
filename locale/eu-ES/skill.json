@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ahots baxua",
+  "description": "Zarata handia ateratzen ari gara? Galdetu zenbat dezibel dauden, edo utzi zarata zaintzen – ikasgelan, edo etxean gauez – eta adeitasunez esaten ahotsa pixka bat jaistea komeni denean. Bolumena bakarrik neurtzen da; ez da ezer grabatzen.",
+  "examples": [
+    "zenbat zarata ateratzen ari gara",
+    "zenbat dezibel daude",
+    "zaindu zarata",
+    "hitz egin dezagun ahots baxuan hamar minutuz",
+    "orain talde lana da",
+    "isileko lana hamar minutuz",
+    "isilik egon gara",
+    "erabili ahots baxua 20 ondoren",
+    "utzi zarata zaintzeari",
+    "kalibratu zarata neurgailua 55 dezibeletan"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

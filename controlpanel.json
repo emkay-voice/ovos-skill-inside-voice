@@ -1,0 +1,238 @@
+{
+ "controlpanel": 1,
+ "id": "inside_voice",
+ "title": "iv.title",
+ "group": "more",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.inside_voice.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "iv.intro"
+  },
+  {
+   "type": "status",
+   "heading": "iv.now",
+   "query": "ovos.inside_voice.status",
+   "refresh": 3,
+   "rows": [
+    {
+     "text": "iv.not_listening",
+     "when": "!listening"
+    },
+    {
+     "label": "iv.room",
+     "text": "iv.db",
+     "when": "db"
+    },
+    {
+     "text": "iv.guess",
+     "when": "guess"
+    },
+    {
+     "label": "iv.watch",
+     "text": "iv.mode_calm",
+     "when": "is_calm"
+    },
+    {
+     "label": "iv.watch",
+     "text": "iv.mode_group",
+     "when": "is_group"
+    },
+    {
+     "label": "iv.watch",
+     "text": "iv.mode_silent",
+     "when": "is_silent"
+    },
+    {
+     "label": "iv.watch",
+     "text": "iv.evening_now",
+     "when": "evening_now"
+    },
+    {
+     "label": "iv.watch",
+     "text": "iv.nothing",
+     "when": "nothing"
+    }
+   ],
+   "actions": [
+    {
+     "label": "iv.start_calm",
+     "send": "ovos.inside_voice.start",
+     "data": {
+      "mode": "calm"
+     },
+     "privileged": false,
+     "when": "!is_calm"
+    },
+    {
+     "label": "iv.start_group",
+     "send": "ovos.inside_voice.start",
+     "data": {
+      "mode": "group"
+     },
+     "privileged": false,
+     "when": "!is_group"
+    },
+    {
+     "label": "iv.start_silent",
+     "send": "ovos.inside_voice.start",
+     "data": {
+      "mode": "silent"
+     },
+     "privileged": false,
+     "when": "!is_silent"
+    },
+    {
+     "label": "iv.stop",
+     "send": "ovos.inside_voice.stop",
+     "privileged": false,
+     "when": "watching"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "iv.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "limit_calm",
+     "label": "iv.limit_calm",
+     "type": "number",
+     "default": 62,
+     "min": 30,
+     "max": 100,
+     "step": 1,
+     "hint": "iv.limit_hint"
+    },
+    {
+     "name": "limit_group",
+     "label": "iv.limit_group",
+     "type": "number",
+     "default": 70,
+     "min": 30,
+     "max": 100,
+     "step": 1
+    },
+    {
+     "name": "limit_silent",
+     "label": "iv.limit_silent",
+     "type": "number",
+     "default": 48,
+     "min": 30,
+     "max": 100,
+     "step": 1
+    },
+    {
+     "name": "reaction",
+     "label": "iv.reaction",
+     "type": "select",
+     "default": "voice",
+     "options": [
+      {
+       "value": "face",
+       "label": "iv.face"
+      },
+      {
+       "value": "sound",
+       "label": "iv.sound"
+      },
+      {
+       "value": "voice",
+       "label": "iv.voice"
+      }
+     ]
+    },
+    {
+     "name": "meter",
+     "label": "iv.meter",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "iv.evening",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "evening",
+     "label": "iv.evening_check",
+     "type": "checkbox",
+     "default": false
+    },
+    {
+     "name": "evening_start",
+     "label": "iv.evening_start",
+     "type": "time",
+     "default": "20:00"
+    },
+    {
+     "name": "evening_end",
+     "label": "iv.evening_end",
+     "type": "time",
+     "default": "07:00"
+    },
+    {
+     "name": "limit_evening",
+     "label": "iv.limit_evening",
+     "type": "number",
+     "default": 60,
+     "min": 30,
+     "max": 100,
+     "step": 1
+    },
+    {
+     "name": "evening_reaction",
+     "label": "iv.reaction",
+     "type": "select",
+     "default": "face",
+     "options": [
+      {
+       "value": "face",
+       "label": "iv.face"
+      },
+      {
+       "value": "sound",
+       "label": "iv.sound"
+      },
+      {
+       "value": "voice",
+       "label": "iv.voice"
+      }
+     ],
+     "hint": "iv.evening_hint"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "iv.calibrate",
+   "text": "iv.calibrate_text"
+  },
+  {
+   "type": "form",
+   "save": {
+    "send": "ovos.inside_voice.calibrate",
+    "label": "iv.calibrate"
+   },
+   "fields": [
+    {
+     "name": "db",
+     "label": "iv.calibrate_db",
+     "type": "number",
+     "default": 60,
+     "min": 20,
+     "max": 120,
+     "step": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-inside-voice"
+version = "0.1.0a1"
+description = "How loud are we? Ask how many decibels it is, or let it keep an eye on the noise - in a class, or at home in the evening - and say kindly when we should keep it down a little. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "noise", "decibel", "classroom", "school", "family"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Home Automation",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-utils>=0.0.38",
+    "ovos-bus-client>=0.0.8",
+    "ovos-date-parser",
+    "ovos-number-parser",
+    "ovos-audio-transformer-plugin-noise-level>=0.1.0a1",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-inside-voice"
+Issues = "https://github.com/emkay-voice/ovos-skill-inside-voice/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-inside-voice.emkay-voice" = "ovos_skill_inside_voice:InsideVoiceSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_inside_voice"]
+
+[tool.setuptools.package-dir]
+ovos_skill_inside_voice = ""
+
+[tool.setuptools.package-data]
+ovos_skill_inside_voice = ["locale/**/*", "sounds/*.wav", "*.json", "*.png", "*.svg"]

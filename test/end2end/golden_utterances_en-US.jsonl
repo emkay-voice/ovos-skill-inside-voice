@@ -1,0 +1,29 @@
+{"utterance": "calibrate the noise meter", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "calibrate the noise meter to 55 decibels", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "keep an eye on the noise", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "watch the noise level", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "monitor the noise level", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "use inside voices for ten minutes", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "stop watching the noise in the evening", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "no inside voices in the evening", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "we can be loud in the evening", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "use inside voices in the evening", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "keep an eye on the noise every evening", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "use inside voices after 20", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "it is group work now", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "start group work", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "keep an eye on the noise during group work", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "have we been quiet", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "have we been too loud", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "have we been too noisy", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "how loud are we", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "how loud is it in here", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "how noisy is it in here", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "how many decibels is it", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "stop watching the noise", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "stop keeping an eye on the noise", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "we don't have to use inside voices any more", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "it is silent work now", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "start silent work", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "we have to be completely quiet now", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "silent work for ten minutes", "lang": "en-US", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

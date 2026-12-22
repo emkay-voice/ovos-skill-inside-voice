@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Inside Voice",
+  "description": "How loud are we? Ask how many decibels it is, or let it keep an eye on the noise – in a class, or at home in the evening – and say kindly when we should keep it down a little. Only how loud it is gets measured; nothing is recorded.",
+  "examples": [
+    "how loud are we",
+    "how many decibels is it",
+    "keep an eye on the noise",
+    "use inside voices for ten minutes",
+    "it is group work now",
+    "silent work for ten minutes",
+    "have we been quiet",
+    "use inside voices after 20",
+    "stop watching the noise",
+    "calibrate the noise meter to 55 decibels"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

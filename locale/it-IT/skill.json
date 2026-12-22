@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Voce bassa",
+  "description": "Stiamo facendo troppo rumore? Chiedi quanti decibel ci sono, o lascia che tenga d'occhio il rumore – in classe, o a casa la sera – e che avvisi gentilmente quando è meglio abbassare un po' la voce. Si misura solo il volume; non viene registrato nulla.",
+  "examples": [
+    "quanto rumore stiamo facendo",
+    "quanti decibel ci sono",
+    "tieni d'occhio il rumore",
+    "parliamo a voce bassa per dieci minuti",
+    "adesso c'è il lavoro di gruppo",
+    "lavoro in silenzio per dieci minuti",
+    "siamo stati in silenzio",
+    "parliamo a voce bassa dopo le 20",
+    "smetti di tenere d'occhio il rumore",
+    "calibra il misuratore di rumore a 55 decibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

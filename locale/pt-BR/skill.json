@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Voz baixinha",
+  "description": "Estamos fazendo muito barulho? Pergunte quantos decibéis há, ou deixe que ele fique de olho no barulho – na aula, ou em casa à noite – e avise com gentileza quando for melhor baixar um pouco a voz. Só o volume é medido; nada é gravado.",
+  "examples": [
+    "quanto barulho estamos fazendo",
+    "quantos decibéis tem",
+    "fique de olho no barulho",
+    "vamos usar a voz baixinha por dez minutos",
+    "agora é trabalho em grupo",
+    "trabalho em silêncio por dez minutos",
+    "ficamos em silêncio",
+    "vamos usar a voz baixinha depois das 20",
+    "pare de ficar de olho no barulho",
+    "calibre o medidor de ruído para 55 decibéis"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

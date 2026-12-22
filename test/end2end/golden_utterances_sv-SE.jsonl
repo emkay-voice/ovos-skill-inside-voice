@@ -1,0 +1,29 @@
+{"utterance": "kalibrera bullermätaren", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "kalibrera bullermätaren till 55 decibel", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "håll koll på ljudnivån", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "håll ett öga på bullret", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "använd innerröst", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "använd innerröst i tio minuter", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "håll inte koll på ljudnivån på kvällen", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "ingen innerröst på kvällen", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "vi får låta på kvällen", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "använd innerröst på kvällen", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "håll koll på ljudnivån varje kväll", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "använd innerröst efter klockan 20", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "nu är det grupparbete", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "starta grupparbete", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "håll koll på ljudnivån under grupparbetet", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "har vi varit tysta", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "har vi låtit för mycket", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "har vi använt innerröst", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "hur mycket låter vi", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hur högljutt är det här inne", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hur bullrigt är det här inne", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "hur många decibel är det", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "sluta hålla koll på ljudnivån", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sluta hålla ett öga på bullret", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "vi behöver inte använda innerröst längre", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "nu är det tyst arbete", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "starta tyst arbete", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "nu ska vi vara helt tysta", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "tyst arbete i tio minuter", "lang": "sv-SE", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Binnenstem",
+  "description": "Hoe hard praten we? Vraag hoeveel decibel het is, of laat het op het geluid letten – in de klas of 's avonds thuis – en vriendelijk zeggen wanneer het wat zachter mag. Alleen hoe hard het is wordt gemeten; er wordt niets opgenomen.",
+  "examples": [
+    "hoe luid zijn we",
+    "hoeveel decibel is het",
+    "let op het lawaai",
+    "tien minuten binnenstem gebruiken",
+    "het is nu groepswerk",
+    "tien minuten stilwerken",
+    "zijn we stil geweest",
+    "gebruik je binnenstem na 20 uur",
+    "let niet meer op het lawaai",
+    "kalibreer de geluidsmeter op 55 decibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

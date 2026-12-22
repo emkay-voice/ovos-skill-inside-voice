@@ -1,0 +1,29 @@
+{"utterance": "calibre le sonomètre", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "calibre le sonomètre à 55 décibels", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calibrate.intent", "machine_generated": true}
+{"utterance": "surveille le bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "surveille le niveau de bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "parlons à voix douce", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "parlons à voix douce pendant dix minutes", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "ne surveille plus le bruit le soir", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "plus de voix douce le soir", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "on peut faire du bruit le soir", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_off.intent", "machine_generated": true}
+{"utterance": "parlons à voix douce le soir", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "surveille le bruit tous les soirs", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "parlons à voix douce après 20 heures", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "evening_on.intent", "machine_generated": true}
+{"utterance": "c'est le travail de groupe maintenant", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "commence le travail de groupe", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "surveille le bruit pendant le travail de groupe", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "group.intent", "machine_generated": true}
+{"utterance": "est-ce qu'on a été silencieux", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "est-ce qu'on a fait trop de bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "est-ce qu'on a parlé à voix douce", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_did_we_do.intent", "machine_generated": true}
+{"utterance": "est-ce qu'on fait beaucoup de bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "quel est le niveau de bruit ici", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "quel est le niveau de bruit dans la pièce", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "combien de décibels il y a", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "how_loud.intent", "machine_generated": true}
+{"utterance": "arrête de surveiller le bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "ne surveille plus le bruit", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "on n'a plus besoin de parler à voix douce", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "c'est le travail en silence maintenant", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "commence le travail en silence", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "on doit être complètement silencieux maintenant", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}
+{"utterance": "travail en silence pendant dix minutes", "lang": "fr-FR", "skill_id": "ovos-skill-inside-voice.emkay-voice", "intent_label": "silent.intent", "machine_generated": true}

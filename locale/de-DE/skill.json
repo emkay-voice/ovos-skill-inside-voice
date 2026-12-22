@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Zimmerlautstärke",
+  "description": "Wie laut sind wir? Frag, wie viel Dezibel es sind, oder lass es auf den Lärm achten – in der Klasse oder abends zu Hause – und freundlich Bescheid sagen, wenn wir etwas leiser sein sollten. Nur die Lautstärke wird gemessen; nichts wird aufgenommen.",
+  "examples": [
+    "wie laut sind wir",
+    "wie viel dezibel sind es",
+    "achte auf den lärm",
+    "zehn minuten zimmerlautstärke",
+    "jetzt ist gruppenarbeit",
+    "zehn minuten stillarbeit",
+    "waren wir leise",
+    "zimmerlautstärke ab 20 uhr",
+    "achte nicht mehr auf den lärm",
+    "kalibriere den lärmmesser auf 55 dezibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

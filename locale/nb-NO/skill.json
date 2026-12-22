@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Innestemme",
+  "description": "Hvor mye bråker vi? Spør hvor mange desibel det er, eller la den følge med på støyen – i klassen eller hjemme om kvelden – og si vennlig fra når vi bør dempe oss litt. Bare hvor høyt det er, blir målt; ingenting blir tatt opp.",
+  "examples": [
+    "hvor mye bråker vi",
+    "hvor mange desibel er det",
+    "følg med på støyen",
+    "bruk innestemme i ti minutter",
+    "nå er det gruppearbeid",
+    "stillearbeid i ti minutter",
+    "har vi vært stille",
+    "bruk innestemme etter klokken 20",
+    "slutt å følge med på støyen",
+    "kalibrer støymåleren til 55 desibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

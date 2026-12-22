@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Voix douce",
+  "description": "Est-ce qu'on fait trop de bruit ? Demande combien de décibels il y a, ou laisse-la surveiller le bruit – en classe, ou le soir à la maison – et dire gentiment quand il faut baisser un peu la voix. Seul le volume est mesuré ; rien n'est enregistré.",
+  "examples": [
+    "est-ce qu'on fait beaucoup de bruit",
+    "combien de décibels il y a",
+    "surveille le bruit",
+    "parlons à voix douce pendant dix minutes",
+    "c'est le travail de groupe maintenant",
+    "travail en silence pendant dix minutes",
+    "est-ce qu'on a été silencieux",
+    "parlons à voix douce après 20 heures",
+    "arrête de surveiller le bruit",
+    "calibre le sonomètre à 55 décibels"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

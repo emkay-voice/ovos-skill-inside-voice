@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Veu baixa",
+  "description": "Fem molt soroll? Pregunta quants decibels hi ha, o deixa que vigili el soroll – a classe, o a casa al vespre – i que avisi amablement quan convingui abaixar una mica la veu. Només es mesura el volum; no s'enregistra res.",
+  "examples": [
+    "quant soroll fem",
+    "quants decibels hi ha",
+    "vigila el soroll",
+    "parlem amb veu baixa durant deu minuts",
+    "ara toca treball en grup",
+    "treball en silenci durant deu minuts",
+    "hem estat en silenci",
+    "parlem amb veu baixa després de les 20",
+    "deixa de vigilar el soroll",
+    "calibra el mesurador de soroll a 55 decibels"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

@@ -1,0 +1,30 @@
+{
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pip_spec": "ovos-skill-inside-voice",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Indestemme",
+  "description": "Hvor meget larmer vi? Spørg, hvor mange decibel der er, eller lad den holde øje med støjen – i klassen eller hjemme om aftenen – og sige venligt til, når vi skal dæmpe os lidt. Kun hvor højt der er, bliver målt; intet bliver optaget.",
+  "examples": [
+    "hvor meget larmer vi",
+    "hvor mange decibel er der",
+    "hold øje med støjen",
+    "brug indestemme i ti minutter",
+    "nu er det gruppearbejde",
+    "stillearbejde i ti minutter",
+    "har vi været stille",
+    "brug indestemme efter klokken 20",
+    "hold op med at holde øje med støjen",
+    "kalibrer støjmåleren til 55 decibel"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png"
+}

@@ -1,0 +1,42 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  mycroft.audio.play_sound:
+    when: it has been too loud for 8 seconds – the soft "shh"
+  ovos.face.expression:
+    when: it gets too loud, and when it is calm again – the face shows it
+    data: '{name, seconds}'
+  ovos.noise.calibrate:
+    when: someone says what a sound level meter shows
+    data: '{id, db}'
+  ovos.noise.status:
+    when: someone asks how loud it is
+  ovos.noise.unwatch:
+    when: it stops keeping an eye on the noise
+    data: '{id}'
+  ovos.noise.watch:
+    when: someone asks it to keep an eye on the noise, or the evening starts
+    data: '{id, limit_db, hold, levels}'
+listens:
+  ovos.inside_voice.calibrate:
+    does: 'control panel: what a sound level meter shows'
+    data: '{db}'
+  ovos.inside_voice.start:
+    does: 'control panel: keeps an eye on the noise'
+    data: '{mode: calm, group or silent}'
+    reply: '{started}'
+  ovos.inside_voice.status:
+    does: 'control panel: how loud it is, and what it keeps an eye on'
+    reply: '{listening, watching, nothing, evening_now, is_calm, is_group, is_silent, db, guess}'
+  ovos.inside_voice.stop:
+    does: 'control panel: stops keeping an eye on the noise'
+    reply: '{stopped}'
+  ovos.noise.calm:
+    does: shows a happy face
+  ovos.noise.level:
+    does: moves the meter on the screen, and counts how it goes
+  ovos.noise.loud:
+    does: shows it on the face, then says "shh", then says it in words
+  ovos.noise.ready:
+    does: asks the listener again for what it was watching
