@@ -22,7 +22,10 @@ import ovos_skill_inside_voice as package  # noqa: E402
 from ovos_skill_inside_voice import InsideVoiceSkill, clock_minutes, gauge, in_evening  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGS = sorted(p.name for p in (ROOT / "locale").iterdir())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 _ids = itertools.count(1)
 
 
@@ -357,7 +360,6 @@ FIELD = re.compile(r"\{\w+\}")
 
 
 def test_every_language_has_every_text():
-    assert len(LANGS) == 14
     en = ROOT / "locale/en-US"
     for lang in LANGS:
         here = ROOT / "locale" / lang
