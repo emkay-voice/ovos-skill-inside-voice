@@ -47,6 +47,35 @@ It is a friendly helper, not a measuring instrument: don't use it to decide whet
 
 In the control panel, on its own page *Inside Voice*: the limits, how far it goes when it gets too loud (the face only, then "shh", then words), the meter on the screen, the evening's hours, and calibrating. You can start and stop it there too.
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-inside-voice.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `limit_calm` | `62` | Inside voices: too loud over this many dB. Ordinary talk is about 60, a quiet library about 45 |
+| `limit_group` | `70` | Group work: too loud over this many dB |
+| `limit_silent` | `48` | Silent work: too loud over this many dB |
+| `reaction` | `"voice"` | `"face"`: show it on the face only. `"sound"`: the face, then a soft "shh". `"voice"`: the face, "shh", then words |
+| `meter` | `true` | Show the meter on the screen |
+| `evening` | `false` | Keep an eye on the noise in the evening |
+| `evening_start` | `"20:00"` | When the evening begins |
+| `evening_end` | `"07:00"` | When it ends |
+| `limit_evening` | `60` | The evening: too loud over this many dB |
+| `evening_reaction` | `"face"` | The same as `reaction`, in the evening. Without a screen, `"face"` is a soft "shh" |
+
+For example, to keep an eye on the noise in the evening:
+
+```json
+{
+  "evening": true,
+  "evening_start": "19:30"
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work at once.
+
 ## Install
 
 ```bash
